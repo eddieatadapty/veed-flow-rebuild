@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VEED Wrapped 2026</title>
+<meta name="description" content="A holiday growth audit for VEED from Adapty: what creators say, what your first launch shows and five ideas for 2027.">
+<meta property="og:title" content="VEED, your 2026 is wrapped">
+<meta property="og:description" content="What creators say, what your first launch shows and five ideas for 2027. A holiday growth audit from Adapty.">
+<meta property="og:url" content="https://eddieatadapty.github.io/veed-flow-rebuild/wrapped.html">
+<meta property="og:image" content="https://eddieatadapty.github.io/veed-flow-rebuild/assets/wrapped/veed-wrapped-og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://eddieatadapty.github.io/veed-flow-rebuild/assets/wrapped/veed-wrapped-og.png">
+<link rel="icon" href="assets/brand/appstore-icon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* VEED: their near-black editor, the lime they use for every button, the deep green panels and the violet of
+     their AI features; an edit suite after hours, a timeline strip for the ground, string lights and gold as the
+     festive accent. "Happy holidays", no snow: creators edit from everywhere. */
+  --night:#111212; --navy:#1d3a26; --blue:#2c6b37; --sky:#b3fe5c; --sky2:#d9ffad; --skyp:#f1ffe0;
+  --pro:#8e61f4; --pro2:#4e53f0; --prodeep:#140c2e; --lilac:#c9b3ff;
+  --gold:#ffd27a; --gold2:#ffe7b0; --green:#b3fe5c; --orange:#f37b3e;
+  --cream:#f3f5ef; --ink:#121212; --white:#ffffff;
+  --grad:linear-gradient(90deg,#b3fe5c,#c9b3ff);
+  --sans:'Inter',-apple-system,system-ui,sans-serif; --serif:'Fraunces',Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:var(--night);color:var(--white);font-family:var(--sans);overflow:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+
+/* ───────── gift scene: an edit suite after hours, the timeline lit below ───────── */
+.scene{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  background:linear-gradient(180deg,#0c0d0d 0%,#121413 38%,#16201a 60%,#1d3a26 80%,#2b5433 92%,#3f7a40 100%);overflow:hidden}
+.glow{position:absolute;left:50%;bottom:40px;width:1000px;height:520px;margin-left:-500px;pointer-events:none;
+  background:radial-gradient(closest-side,rgba(179,254,92,.55),rgba(142,97,244,.28) 50%,rgba(142,97,244,0) 100%)}
+.bokeh{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.bokeh i{position:absolute;border-radius:50%;filter:blur(18px);opacity:.2;background:var(--c);animation:drift var(--t) ease-in-out infinite alternate}
+@keyframes drift{to{translate:var(--dx) var(--dy)}}
+#spark{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.garland{position:absolute;top:0;left:0;right:0;height:96px;pointer-events:none;z-index:1}
+.garland svg{position:absolute;left:0;top:0}
+.bulb{position:absolute;width:12px;height:12px;border-radius:50%;transform:translate(-50%,-1px);
+  background:var(--c);box-shadow:0 0 14px 4px var(--c);animation:lighton .5s var(--on,0s) both,twinkle var(--t,1.6s) ease-in-out calc(var(--on,0s) + .5s) infinite}
+.bulb::before{content:"";position:absolute;left:4px;top:-4px;width:4px;height:5px;background:#050606;border-radius:1px}
+@keyframes lighton{from{opacity:.12;box-shadow:none;filter:grayscale(1)}}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.45;box-shadow:0 0 5px 1px var(--c)}}
+/* the timeline: a dark strip with sprocket holes, lime markers and white-gold lights that chase */
+.shore{position:absolute;left:0;right:0;bottom:0;height:104px;pointer-events:none;z-index:1}
+.shore svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.rl{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--c);box-shadow:0 0 10px 3px var(--c);transform:translate(-50%,-50%);opacity:.9}
+.rl.ch{animation:chase 1.6s linear infinite;animation-delay:var(--dl)}
+@keyframes chase{0%,100%{opacity:.4}8%{opacity:1;box-shadow:0 0 16px 6px var(--c)}22%{opacity:.4}}
+.bar{position:absolute;bottom:14px;left:20px;right:20px;display:flex;justify-content:space-between;align-items:center;z-index:3;font-size:13px;font-weight:700;color:rgba(255,255,255,.9)}
+.bar .brand{opacity:.8}
+.bar .skip{text-decoration:none;border-bottom:1.5px solid rgba(255,255,255,.4)}
+@media (max-width:520px){.bar .brand{display:none}.bar{justify-content:flex-end}}
+.intro{position:relative;z-index:2;text-align:center;padding:0 20px;margin-top:64px}
+.kick{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--sky)}
+.intro h1{font-weight:900;font-size:clamp(40px,6.6vw,84px);line-height:.95;letter-spacing:-.04em;margin:14px 0 14px}
+.intro h1 em,.gs-copy h2 em{font-family:var(--serif);font-style:italic;font-weight:600;letter-spacing:-.02em;
+  background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
+.intro p{font-size:clamp(15px,1.5vw,18px);opacity:.88;max-width:30em;margin:0 auto;line-height:1.45}
+
+.giftwrap{position:relative;z-index:2;margin-top:clamp(24px,5vh,56px);width:300px;height:280px;display:flex;justify-content:center;align-items:flex-end}
+.dropin{animation:dropin 1.1s cubic-bezier(.3,1.5,.5,1) .25s both}
+@keyframes dropin{from{transform:translateY(-110vh) rotate(-8deg)}}
+.gift{position:relative;font-size:var(--gs,17px);width:16em;height:14em;cursor:pointer;outline:none;
+  animation:wiggle 3.2s ease-in-out 1.6s infinite;transform-origin:50% 100%}
+.gift:focus-visible{outline:3px solid var(--sky);outline-offset:8px;border-radius:12px}
+.gift:hover .g-lid{transform:translateY(-.5em) rotate(-2deg)}
+@keyframes wiggle{0%,62%,100%{transform:rotate(0)}66%{transform:rotate(-4deg)}70%{transform:rotate(4deg)}74%{transform:rotate(-3deg)}78%{transform:rotate(2deg)}82%{transform:rotate(0)}}
+.g-shadow{position:absolute;left:.5em;right:.5em;bottom:-.9em;height:1.6em;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.5),transparent)}
+.g-box,.g-lid{background-color:var(--blue)}
+.g-box{position:absolute;left:1em;bottom:0;width:14em;height:9.6em;border-radius:.5em;overflow:hidden;
+  background-image:var(--pat-paper),linear-gradient(180deg,#b3fe5c 0%,#7fcf3c 100%);background-size:4.4em 4.4em,auto;
+  box-shadow:inset 0 -1.2em 1.6em rgba(0,0,0,.3),0 .6em 1.4em rgba(0,0,0,.5),inset 0 0 0 .08em rgba(255,255,255,.12)}
+.rib-v{position:absolute;top:0;bottom:0;left:50%;width:2.3em;transform:translateX(-50%);
+  background:linear-gradient(90deg,#5a35c9,#8e61f4 25%,#d9ccff 50%,#8e61f4 75%,#6a43dc)}
+.rib-h{position:absolute;left:0;right:0;top:42%;height:2.1em;
+  background:linear-gradient(180deg,#5a35c9,#8e61f4 25%,#d9ccff 50%,#8e61f4 75%,#6a43dc)}
+.g-lid{position:absolute;left:0;bottom:9.2em;width:16em;height:3.3em;border-radius:.45em;z-index:3;
+  background-image:var(--pat-paper),linear-gradient(180deg,#d2ff9a,#a4f04c);background-size:4.4em 4.4em,auto;
+  box-shadow:0 .35em .6em rgba(0,0,0,.45);transition:transform .25s ease}
+.bow{position:absolute;left:50%;bottom:2.8em;width:8.4em;transform:translateX(-50%);z-index:2;filter:drop-shadow(0 .2em .2em rgba(20,8,50,.4))}
+.g-tag{position:absolute;right:-3.6em;top:5.4em;z-index:4;background:var(--cream);color:var(--ink);font-size:.62em;font-weight:700;
+  padding:.7em .9em .7em 1.5em;border-radius:.3em .5em .5em .3em;transform:rotate(11deg);line-height:1.3;box-shadow:0 .3em .6em rgba(0,0,0,.4);
+  clip-path:polygon(.9em 0,100% 0,100% 100%,.9em 100%,0 50%)}
+.g-tag::before{content:"";position:absolute;left:.7em;top:50%;width:.45em;height:.45em;margin-top:-.22em;border-radius:50%;background:var(--night)}
+.g-tag b{display:block;font-family:var(--serif);font-style:italic;font-weight:600;font-size:1.25em;color:var(--blue);white-space:nowrap}
+.hint{position:relative;z-index:2;margin-top:30px;margin-bottom:84px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.hint button{background:var(--sky);color:var(--ink);font-weight:800;font-size:16px;padding:14px 26px;border-radius:999px;
+  box-shadow:0 10px 30px rgba(179,254,92,.4);animation:pulse 2s ease-in-out infinite}
+.hint button:hover{background:var(--sky2)}
+.hint small{font-size:12.5px;opacity:.85;color:#fff;font-weight:600}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+
+.rays{position:absolute;left:50%;bottom:120px;width:620px;height:620px;margin-left:-310px;margin-bottom:-310px;pointer-events:none;
+  opacity:0;transform:scale(.1);transition:opacity .5s,transform .8s cubic-bezier(.2,.9,.3,1)}
+.rays svg{width:100%;height:100%;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.mini{position:absolute;left:50%;bottom:90px;width:108px;height:138px;margin-left:-54px;border-radius:12px;padding:12px;display:flex;flex-direction:column;justify-content:flex-end;
+  opacity:0;transform:translateY(20px) scale(.3);transition:transform .7s cubic-bezier(.2,1.5,.4,1),opacity .3s;box-shadow:0 14px 30px rgba(0,0,0,.45);z-index:1}
+.mini b{font-weight:900;font-size:34px;line-height:.9;letter-spacing:-.04em;white-space:nowrap}
+.mini span{font-size:11.5px;font-weight:700;line-height:1.15;margin-top:6px}
+.mini.m1{background:var(--night);color:var(--white)} .mini.m1 b{color:var(--sky)}
+.mini.m2{background:var(--sky);color:var(--ink)}
+.mini.m3{background:var(--cream);color:var(--ink);width:124px;margin-left:-62px} .mini.m3 b{color:var(--pro);font-size:24px}
+.scene.opened .gift{animation:none}
+.scene.opened .g-lid{transform:translate(-3em,-11em) rotate(-30deg);opacity:0;transition:transform .7s cubic-bezier(.3,.7,.2,1),opacity .4s .45s}
+.scene.opened .rays{opacity:.9;transform:scale(1)}
+.scene.opened .mini{opacity:1}
+.scene.opened .mini.m1{transform:translate(-124px,-150px) rotate(-12deg);transition-delay:.25s}
+.scene.opened .mini.m2{transform:translate(0,-190px) rotate(2deg);transition-delay:.35s}
+.scene.opened .mini.m3{transform:translate(124px,-140px) rotate(12deg);transition-delay:.45s}
+.scene.opened .hint,.scene.opened .intro{opacity:.15;transition:opacity .5s}
+#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9}
+/* short screens: keep the kicker below the lights and the button above the timeline */
+@media (max-height:740px){
+  .intro{margin-top:78px} .intro h1{font-size:clamp(34px,5.6vw,60px);margin:8px 0 10px} .intro p{font-size:14.5px}
+  .giftwrap{height:200px;margin-top:10px} .gift{--gs:12.5px} .hint{margin-top:14px;margin-bottom:96px} .hint small{display:none}
+  .garland{height:70px} .rays{bottom:90px}
+}
+
+/* ───────── story ───────── */
+.storywrap{position:fixed;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;
+  background:rgba(10,11,11,.84);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;visibility:hidden;transition:opacity .45s,visibility .45s}
+.storywrap.on{opacity:1;visibility:visible}
+.story{--H:min(92vh,880px);height:var(--H);width:calc(var(--H)*9/16);max-width:100vw;position:relative;border-radius:22px;overflow:hidden;
+  container-type:size;transform:scale(.6) translateY(30%);transition:transform .6s cubic-bezier(.2,.9,.25,1);box-shadow:0 40px 100px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.06);
+  user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.storywrap.on .story{transform:none}
+.side{position:absolute;top:50%;margin-top:-24px;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.12);display:grid;place-items:center;z-index:2;font-size:22px}
+.side:hover{background:rgba(255,255,255,.22)}
+.side.prev{right:calc(50% + var(--sw)/2 + 20px)} .side.next{left:calc(50% + var(--sw)/2 + 20px)}
+@media (max-width:640px){
+  .story{--H:100dvh;width:100vw;height:100dvh;border-radius:0}
+  .side{display:none}
+}
+#sspark{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.bars{position:absolute;top:3cqw;left:3.6cqw;right:3.6cqw;display:flex;gap:1cqw;z-index:6}
+.pb{flex:1;height:.75cqw;min-height:3px;border-radius:9px;background:rgba(255,255,255,.3);overflow:hidden}
+.pb i{display:block;height:100%;width:0;background:#fff;border-radius:9px}
+.shead{position:absolute;top:6.4cqw;left:4.4cqw;right:3cqw;display:flex;align-items:center;gap:1.6cqw;z-index:6;font-size:3.3cqw;font-weight:700}
+.stmark{height:4.2cqw;width:auto;display:block;margin-right:1.6cqw}
+.stmark.dk{display:none}
+.shead .sp{flex:1}
+.shead .ttl{white-space:nowrap;opacity:.85}
+@container (max-width:360px){.shead .ttl{display:none}}
+.shead > button{width:8.4cqw;height:8.4cqw;border-radius:50%;display:grid;place-items:center;font-size:4cqw}
+.shead > button:hover{background:rgba(255,255,255,.14)}
+.story.light .pb{background:rgba(18,18,18,.16)} .story.light .pb i{background:var(--ink)}
+.story.light .shead{color:var(--ink)}
+.story.light .stmark.lt{display:none} .story.light .stmark.dk{display:block}
+.taps{position:absolute;inset:0;z-index:1}
+
+.card{position:absolute;inset:0;padding:19cqw 7.5cqw 8cqw;display:flex;flex-direction:column;overflow:hidden;
+  opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s;pointer-events:none}
+.card.on{opacity:1;visibility:visible}
+.card a,.card button{pointer-events:auto}
+.card > *{position:relative;z-index:2}
+.card > .deco{position:absolute;inset:0;z-index:0;pointer-events:none}
+.card::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background-image:var(--pat);background-size:var(--ps,24cqw);opacity:var(--po,.14)}
+.bg-night{background:radial-gradient(70% 55% at 85% 4%,rgba(179,254,92,.34),transparent 62%),radial-gradient(60% 50% at 6% 100%,rgba(142,97,244,.4),transparent 70%),linear-gradient(180deg,#1d3a26,#111212);color:var(--white);--pat:var(--pat-stars);--po:.16}
+.bg-pro{background:radial-gradient(80% 60% at 100% 0%,rgba(179,254,92,.3),transparent 60%),radial-gradient(70% 55% at 0% 100%,rgba(142,97,244,.55),transparent 70%),linear-gradient(170deg,#4e53f0 0%,#3a2a9a 45%,#140c2e 100%);color:var(--white);--pat:var(--pat-stars);--po:.2}
+.bg-cream{background:var(--cream);color:var(--ink);--pat:var(--pat-play);--po:.8;--ps:30cqw}
+.bg-sky{background:linear-gradient(172deg,#f1ffe0 0%,#d9ffad 52%,#b3fe5c 100%);color:var(--ink);--pat:var(--pat-starw);--po:.5}
+.lbl{font-size:3.4cqw;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.h{font-weight:900;font-size:10.4cqw;line-height:.96;letter-spacing:-.04em}
+.h em,.p em{font-family:var(--serif);font-style:italic;font-weight:600;letter-spacing:-.01em}
+.p{font-size:4.5cqw;line-height:1.36;font-weight:500}
+.giant{font-weight:900;line-height:.78;letter-spacing:-.07em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.gtxt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.05em}
+.chip{display:inline-flex;align-items:center;gap:1.4cqw;font-weight:800;font-size:3.6cqw;padding:1.6cqw 3cqw;border-radius:99px}
+.src{font-size:2.9cqw;opacity:.72;line-height:1.35}
+.mt1{margin-top:3cqw}.mt2{margin-top:5cqw}.mt3{margin-top:8cqw}.auto{margin-top:auto}
+.card.on .rv{animation:rise .75s cubic-bezier(.2,.85,.2,1) both;animation-delay:calc(var(--d,0)*1ms)}
+@keyframes rise{from{opacity:0;transform:translateY(7cqw)}}
+.card.on .pop{animation:pop .8s cubic-bezier(.2,1.6,.4,1) both;animation-delay:calc(var(--d,0)*1ms)}
+@keyframes pop{from{opacity:0;transform:scale(.4) rotate(-8deg)}}
+.spinme{animation:spin 30s linear infinite}
+.float{animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -1.6cqw}}
+
+.c1 .h{font-size:11.6cqw}
+.c1 .tagline{font-family:var(--serif);font-style:italic;font-weight:600;font-size:5.8cqw;line-height:1.15;color:var(--sky2)}
+/* their App Store screenshot and icon, tilted under the intro */
+.shotcard{position:absolute!important;z-index:1!important;width:50cqw;right:-6cqw;bottom:-34cqw;transform:rotate(8deg);border-radius:4cqw;overflow:hidden;
+  box-shadow:0 3cqw 6cqw rgba(0,0,0,.55);pointer-events:none}
+.shotcard img{width:100%;display:block}
+.appicon{position:absolute!important;z-index:1!important;width:22cqw;left:9cqw;bottom:16cqw;border-radius:22%;transform:rotate(-10deg);
+  box-shadow:0 3cqw 5cqw rgba(0,0,0,.5);pointer-events:none}
+.card.on .shotcard,.card.on .appicon{animation:tile .9s cubic-bezier(.2,.85,.2,1) .3s both}
+@keyframes tile{from{opacity:0;transform:translateY(12cqw) rotate(0)}}
+.rows{list-style:none;margin-top:5cqw;display:flex;flex-direction:column;gap:3.4cqw}
+.rows li{display:flex;align-items:baseline;gap:4cqw;border-top:.35cqw solid rgba(255,255,255,.18);padding-top:3.4cqw}
+.rows .n{font-weight:900;font-size:14cqw;line-height:.8;letter-spacing:-.05em;color:var(--sky);width:17cqw;flex:none;font-variant-numeric:tabular-nums}
+.rows li > span:last-child{font-size:4.3cqw;line-height:1.3;font-weight:600}
+.steps{list-style:none;margin-top:4cqw;display:flex;flex-direction:column;gap:1.8cqw}
+.steps li{font-weight:800;font-size:5.4cqw;letter-spacing:-.02em;line-height:1.1;white-space:nowrap;display:flex;align-items:baseline;gap:2.4cqw}
+.steps b{display:inline-grid;place-items:center;width:6.4cqw;height:6.4cqw;border-radius:50%;background:var(--blue);color:#fff;font-size:3.4cqw;flex:none;transform:translateY(-.6cqw)}
+.steps li.then{color:var(--pro)} .steps li.then b{background:var(--pro);color:#fff}
+.c4 .shotside{position:absolute!important;z-index:1!important;width:34cqw;right:-5cqw;bottom:-26cqw;transform:rotate(-8deg);border-radius:3cqw;box-shadow:0 3cqw 5cqw rgba(0,0,0,.3);pointer-events:none}
+.ideas{list-style:none;margin-top:5cqw;display:flex;flex-direction:column}
+.ideas li{display:flex;align-items:baseline;gap:3cqw;padding:3.1cqw 0;border-top:.35cqw solid rgba(18,18,18,.14)}
+.ideas li:last-child{border-bottom:.35cqw solid rgba(18,18,18,.14)}
+.ideas .n{font-weight:900;font-size:4cqw;color:var(--blue);width:6cqw;flex:none}
+.ideas b{flex:1;font-weight:800;font-size:4.3cqw;line-height:1.15;letter-spacing:-.01em}
+.ideas i{font-style:normal;font-weight:800;font-size:3.1cqw;white-space:nowrap;background:var(--navy);color:var(--sky2);padding:1cqw 2.2cqw;border-radius:99px}
+.ideas i.rv4{background:var(--pro);color:#fff}
+.phone{position:absolute;z-index:1;width:38cqw;right:-7cqw;bottom:-24cqw;transform:rotate(-7deg);filter:drop-shadow(0 4cqw 6cqw rgba(0,0,0,.5))}
+@container (max-aspect-ratio:1/2){.phone{width:44cqw!important;right:-4cqw;bottom:-14cqw!important}}
+.phone.sm{width:31cqw;right:-6cqw;bottom:-30cqw}
+@container (max-aspect-ratio:1/2){.phone.sm{width:36cqw!important;bottom:-22cqw!important}}
+@container (max-aspect-ratio:1/2){.shotcard{bottom:-10cqw}.appicon{bottom:34cqw}}
+.plans{list-style:none;margin-top:4cqw;display:flex;flex-direction:column;gap:1.6cqw}
+.plans li{display:flex;justify-content:space-between;align-items:baseline;gap:3cqw;font-size:4cqw;font-weight:600;border-top:.3cqw solid rgba(255,255,255,.22);padding-top:1.8cqw}
+.plans li b{font-weight:800;white-space:nowrap}
+.quote{font-family:var(--serif);font-style:italic;font-weight:600;font-size:5.8cqw;line-height:1.18}
+.qby{font-size:3.3cqw;font-weight:700;opacity:.7;margin-top:1.4cqw}
+.btns{display:flex;flex-direction:column;gap:2.6cqw;margin-top:6cqw}
+.btn{display:flex;justify-content:space-between;align-items:center;text-decoration:none;font-weight:800;font-size:4.5cqw;padding:4.2cqw 5cqw;border-radius:99px;background:var(--sky);color:var(--ink)}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 .5cqw rgba(255,255,255,.55)}
+.btn:hover{transform:translateY(-.4cqw)}
+.replay{font-size:3.4cqw;font-weight:700;opacity:.85;text-decoration:underline;margin-top:4cqw;align-self:flex-start}
+.string{display:block;width:calc(100% + 15cqw);height:9cqw;margin:0 -7.5cqw;margin-top:auto;overflow:visible}
+
+@media (prefers-reduced-motion:reduce){
+  .gift,.hint button,.bulb,.rl,.spinme,.float,.rays svg,.bokeh i,.dropin{animation:none!important}
+}
+
+/* ───────── GIF stage (?gif, ?gif&sq): every motion on one 6.4 s loop ───────── */
+#gifStage{display:none}
+body.gifmode{background:#000}
+body.gifmode > *:not(#gifStage){display:none!important}
+body.gifmode #gifStage{display:block;position:fixed;left:0;top:0;width:600px;height:400px;overflow:hidden;
+  background:linear-gradient(180deg,#0c0d0d 0%,#121413 40%,#16201a 62%,#1d3a26 82%,#2b5433 94%,#3f7a40 100%);font-family:var(--sans);color:var(--white)}
+body.gifmode.sq #gifStage{height:600px}
+#gifStage *{animation-duration:6.4s;animation-iteration-count:infinite;animation-timing-function:linear}
+.gs-glow{position:absolute;left:472px;bottom:20px;width:520px;height:300px;margin-left:-260px;background:radial-gradient(closest-side,rgba(179,254,92,.5),rgba(142,97,244,.25) 50%,rgba(142,97,244,0))}
+body.sq .gs-glow{left:300px;width:640px;height:340px;margin-left:-320px}
+.gs-spark{position:absolute;bottom:-8px;width:var(--s);height:var(--s);border-radius:50%;background:var(--c);box-shadow:0 0 6px 1px var(--c);opacity:var(--o);animation-name:gsrise!important;animation-duration:var(--du)!important}
+@keyframes gsrise{0%{transform:translate(0,0);opacity:0}12%{opacity:var(--o)}80%{opacity:var(--o)}100%{transform:translate(var(--dx),calc(var(--rise) * -1));opacity:0}}
+.gs-garland{position:absolute;inset:0 0 auto 0;height:70px;z-index:1}
+.gs-garland svg{position:absolute;left:0;top:0}
+.gs-bulb{position:absolute;width:9px;height:9px;border-radius:50%;transform:translate(-50%,-1px);background:var(--c);box-shadow:0 0 6px 1px var(--c);
+  animation-name:gstw!important;animation-duration:1.6s!important;animation-delay:var(--dl)!important;animation-timing-function:ease-in-out!important}
+@keyframes gstw{0%,100%{opacity:1}50%{opacity:.45}}
+@keyframes gschase{0%,100%{opacity:.4}8%{opacity:1}22%{opacity:.4}}
+.gs-shore{position:absolute;left:0;right:0;bottom:0;height:56px;z-index:1}
+.gs-shore svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.gs-rl{position:absolute;width:5px;height:5px;border-radius:50%;background:var(--c);box-shadow:0 0 4px 1px var(--c);transform:translate(-50%,-50%);opacity:.9}
+.gs-rl.ch{animation-name:gschase!important;animation-duration:1.6s!important;animation-delay:var(--dl)!important}
+.gs-logo{position:absolute;left:38px;top:64px;height:17px;z-index:2}
+.gs-copy{position:absolute;left:38px;top:98px;width:310px;z-index:2}
+.gs-copy .k{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--sky)}
+.gs-copy h2{font-weight:900;font-size:46px;line-height:.93;letter-spacing:-.04em;margin:12px 0 12px}
+.gs-copy p{font-size:14.5px;line-height:1.4;opacity:.9}
+.gs-pill{display:inline-block;margin-top:16px;background:var(--sky);color:var(--ink);font-weight:800;font-size:14.5px;padding:11px 20px;border-radius:99px;box-shadow:0 8px 22px rgba(179,254,92,.35);
+  animation-name:gspulse!important;animation-duration:1.6s!important;animation-timing-function:ease-in-out!important}
+@keyframes gspulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.gs-from{position:absolute;left:38px;bottom:6px;font-size:11px;font-weight:800;color:rgba(255,255,255,.85);letter-spacing:.02em;z-index:2}
+.gs-gw{position:absolute;left:392px;bottom:46px;width:160px;height:140px;z-index:2}
+body.sq .gs-logo{left:50%;transform:translateX(-50%);top:44px;height:18px}
+body.sq .gs-copy{left:0;right:0;top:82px;width:auto;text-align:center}
+body.sq .gs-copy h2{font-size:52px;margin:12px 0 10px}
+body.sq .gs-copy p{max-width:500px;margin:0 auto}
+body.sq .gs-pill{margin-top:14px}
+body.sq .gs-gw{left:220px;bottom:62px}
+body.sq .gs-from{left:0;right:0;text-align:center;bottom:6px}
+.gs-gw .gift{--gs:10px;animation:gswig 6.4s linear infinite}
+@keyframes gswig{0%,8.59%{transform:rotate(0)}10.16%{transform:rotate(-4deg)}11.72%{transform:rotate(4deg)}13.28%{transform:rotate(-3deg)}14.84%{transform:rotate(2deg)}16.41%,21.09%{transform:rotate(0)}22.66%{transform:rotate(-3deg)}24.22%{transform:rotate(3deg)}25.78%,100%{transform:rotate(0)}}
+.gs-gw .g-lid{animation-name:gslid!important;transition:none}
+@keyframes gslid{
+  0%,29.69%{transform:none;opacity:1;animation-timing-function:cubic-bezier(.3,.7,.2,1)}
+  38.28%{transform:translate(-50px,-120px) rotate(-30deg);opacity:1}
+  42.19%,89.06%{transform:translate(-56px,-140px) rotate(-34deg);opacity:0}
+  89.84%{transform:translate(0,-90px);opacity:0;animation-timing-function:cubic-bezier(.5,0,.75,0)}
+  90.63%{opacity:1}
+  94.53%{transform:translate(0,0)}
+  96.09%{transform:translate(0,-6px)}
+  97.66%,100%{transform:none;opacity:1}}
+.gs-gw .g-tag{font-size:.6em}
+.gs-rays{position:absolute;left:80px;top:40px;width:420px;height:420px;margin:-210px 0 0 -210px;animation-name:gsrays!important}
+@keyframes gsrays{0%,29.69%{opacity:0;transform:scale(.1) rotate(0)}36.72%{opacity:.85;transform:scale(1) rotate(6deg)}89.06%{opacity:.85;transform:scale(1) rotate(40deg)}93.75%,100%{opacity:0;transform:scale(.2) rotate(46deg)}}
+.gs-card{position:absolute;left:50%;bottom:40px;width:78px;height:100px;margin-left:-39px;border-radius:9px;padding:9px;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 10px 22px rgba(0,0,0,.5);opacity:0}
+.gs-card b{font-weight:900;font-size:30px;line-height:.9;letter-spacing:-.04em;white-space:nowrap}
+.gs-card span{font-size:9px;font-weight:800;line-height:1.15;margin-top:4px}
+.gs-c1{background:var(--night);color:var(--white);animation-name:gsc1!important} .gs-c1 b{color:var(--sky);font-size:24px}
+.gs-c2{background:var(--sky);color:var(--ink);animation-name:gsc2!important}
+.gs-c3{background:var(--cream);color:var(--ink);animation-name:gsc3!important;width:88px;margin-left:-44px} .gs-c3 b{color:var(--pro);font-size:16px}
+@keyframes gsc1{0%,31.25%{opacity:0;transform:translateY(10px) scale(.3)}32%{opacity:1;animation-timing-function:cubic-bezier(.2,1.5,.4,1)}40.63%,85.94%{opacity:1;transform:translate(-80px,-112px) rotate(-12deg)}91.41%,100%{opacity:0;transform:translateY(10px) scale(.3)}}
+@keyframes gsc2{0%,33.59%{opacity:0;transform:translateY(10px) scale(.3)}34.4%{opacity:1;animation-timing-function:cubic-bezier(.2,1.5,.4,1)}42.97%,85.94%{opacity:1;transform:translate(0,-142px) rotate(2deg)}91.41%,100%{opacity:0;transform:translateY(10px) scale(.3)}}
+@keyframes gsc3{0%,35.94%{opacity:0;transform:translateY(10px) scale(.3)}36.7%{opacity:1;animation-timing-function:cubic-bezier(.2,1.5,.4,1)}45.31%,85.94%{opacity:1;transform:translate(76px,-104px) rotate(12deg)}91.41%,100%{opacity:0;transform:translateY(10px) scale(.3)}}
+.gs-conf{position:absolute;left:80px;top:46px;width:var(--w);height:var(--h);background:var(--c);border-radius:1px;opacity:0;animation-name:gsconf!important}
+@keyframes gsconf{0%,30.47%{opacity:0;transform:translate(0,0) rotate(0)}31.2%{opacity:1;animation-timing-function:cubic-bezier(.1,.7,.3,1)}
+  42.19%{transform:translate(var(--x),var(--y)) rotate(calc(var(--r)*.4));animation-timing-function:cubic-bezier(.5,0,.8,.6)}
+  84.38%{opacity:1}87.5%,100%{opacity:0;transform:translate(calc(var(--x)*1.35),calc(var(--y) + 290px)) rotate(var(--r))}}
+</style>
+</head>
+<body>
+
+<!-- ───────── the gift ───────── -->
+<main class="scene" id="scene">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="bokeh" id="bokeh" aria-hidden="true"></div>
+  <canvas id="spark" aria-hidden="true"></canvas>
+  <div class="garland" id="garland" aria-hidden="true"></div>
+  <div class="intro">
+    <div class="kick">To VEED · from Adapty</div>
+    <h1 data-k="h1"></h1>
+    <p data-k="introP"></p>
+  </div>
+  <div class="giftwrap">
+    <div class="rays" aria-hidden="true"><svg viewBox="-100 -100 200 200" id="raysSvg"></svg></div>
+    <div class="mini m1" aria-hidden="true"><b data-k="mini1n"></b><span data-k="mini1"></span></div>
+    <div class="mini m2" aria-hidden="true"><b data-k="mini2n"></b><span data-k="mini2"></span></div>
+    <div class="mini m3" aria-hidden="true"><b data-k="mini3n"></b><span data-k="mini3"></span></div>
+    <div class="dropin">
+    <div class="gift" id="gift" role="button" tabindex="0" aria-label="Open the gift">
+      <div class="g-shadow"></div>
+      <div class="g-box"><i class="rib-h"></i><i class="rib-v"></i></div>
+      <div class="g-lid"><i class="rib-v"></i>
+        <svg class="bow" viewBox="0 0 120 72" aria-hidden="true">
+          <defs><linearGradient id="bg1" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#E8DEFF"/><stop offset=".5" stop-color="#8E61F4"/><stop offset="1" stop-color="#5A35C9"/></linearGradient></defs>
+          <path d="M57 54 L40 72 L49 72 L60 58 Z M63 54 L80 72 L71 72 L60 58 Z" fill="#5A35C9"/>
+          <path d="M60 50 C34 6 2 14 10 42 C16 62 44 60 60 50 Z" fill="url(#bg1)"/>
+          <path d="M60 50 C86 6 118 14 110 42 C104 62 76 60 60 50 Z" fill="url(#bg1)"/>
+          <path d="M60 50 C42 26 24 24 22 38" stroke="#4A2AA8" stroke-width="2.5" fill="none" opacity=".55"/>
+          <path d="M60 50 C78 26 96 24 98 38" stroke="#4A2AA8" stroke-width="2.5" fill="none" opacity=".55"/>
+          <ellipse cx="60" cy="51" rx="10" ry="9" fill="#8E61F4" stroke="#4A2AA8" stroke-width="2"/>
+        </svg>
+      </div>
+      <div class="g-tag"><b>To: VEED</b>From: Adapty ✦</div>
+    </div>
+    </div>
+  </div>
+  <div class="hint">
+    <button id="openBtn" data-k="openBtn"></button>
+    <small data-k="openSmall"></small>
+  </div>
+  <div class="shore" id="shore" aria-hidden="true"></div>
+  <div class="bar">
+    <span class="brand" data-k="brand"></span>
+    <a class="skip" href="./" data-k="skip"></a>
+  </div>
+</main>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<!-- ───────── the story ───────── -->
+<div class="storywrap" id="wrap" aria-hidden="true">
+  <button class="side prev" id="sPrev" aria-label="Previous card">‹</button>
+  <div class="story" id="story" role="region" aria-label="VEED Wrapped 2026">
+    <div class="bars" id="bars"></div>
+    <div class="shead">
+      <img class="stmark lt" src="assets/brand/veed-logo-light.svg" alt="VEED"><img class="stmark dk" src="assets/brand/veed-logo-dark.svg" alt="">
+      <span class="ttl">Wrapped 2026</span><span class="sp"></span>
+      <button id="pauseBtn" aria-label="Pause">❚❚</button>
+      <button id="closeBtn" aria-label="Close">✕</button>
+    </div>
+    <div class="taps" id="taps"></div>
+
+    <!-- 1 · intro -->
+    <section class="card bg-night c1" data-ms="6500">
+      <div class="shotcard" aria-hidden="true"><img src="assets/brand/appstore-shot-1.jpg" alt=""></div>
+      <img class="appicon" src="assets/brand/appstore-icon.jpg" alt="" aria-hidden="true">
+      <div class="lbl rv" style="color:var(--sky)">VEED Wrapped · 2026</div>
+      <div class="h mt2 rv" style="--d:120" data-k="c1h"></div>
+      <div class="tagline mt2 rv" style="--d:260;max-width:62cqw" data-k="c1t"></div>
+    </section>
+
+    <!-- 2 · what creators love -->
+    <section class="card bg-pro" data-ms="8000">
+      <div class="lbl rv" style="color:var(--sky2)" data-k="c2l"></div>
+      <div class="giant mt2 pop" style="font-size:38cqw;--d:150"><span class="gtxt" data-count="4.8" data-dec="1">4.8</span><span style="color:var(--gold);font-size:.55em;vertical-align:.5em;letter-spacing:0">★</span></div>
+      <div class="p mt1 rv" style="--d:300" data-k="c2p"></div>
+      <div class="quote mt3 rv" style="--d:450">“I use this to trim my weekly long form videos into shorts for my YouTube channel.”</div>
+      <div class="qby rv" style="--d:500">April 2026 · ★★★★★</div>
+      <div class="quote mt2 rv" style="--d:560">“Now I can pump out edits quicker than before.”</div>
+      <div class="qby rv" style="--d:620">October 2026 · ★★★★★</div>
+      <div class="p auto rv" style="--d:760;font-weight:700;padding-top:4cqw;font-size:4.2cqw" data-k="c2e"></div>
+    </section>
+
+    <!-- 3 · what the year said -->
+    <section class="card bg-night" data-ms="9500">
+      <div class="lbl rv" style="color:var(--sky)" data-k="c3l"></div>
+      <div class="h mt1 rv" style="--d:100" data-k="c3h"></div>
+      <ol class="rows">
+        <li class="rv" style="--d:250"><span class="n" data-count="23">23</span><span data-k="c3a"></span></li>
+        <li class="rv" style="--d:400"><span class="n" data-count="18">18</span><span data-k="c3b"></span></li>
+        <li class="rv" style="--d:550"><span class="n" data-count="11">11</span><span data-k="c3c"></span></li>
+      </ol>
+      <div class="src auto rv" style="--d:700" data-k="c3s"></div>
+    </section>
+
+    <!-- 4 · first launch: the paywall comes first -->
+    <section class="card bg-cream c4" data-ms="9000" data-light>
+      <img class="shotside float" src="assets/brand/appstore-shot-2.jpg" alt="" aria-hidden="true">
+      <div class="lbl rv" style="color:var(--blue)" data-k="c4l"></div>
+      <div class="giant mt2 pop" style="font-size:40cqw;color:var(--pro);--d:150">0</div>
+      <div class="h rv" style="--d:250;font-size:7.6cqw;max-width:62cqw" data-k="c4h"></div>
+      <ol class="steps">
+        <li class="rv" style="--d:350"><b>1</b>Open VEED Lite</li>
+        <li class="rv" style="--d:420"><b>2</b>VEED PRO paywall</li>
+        <li class="rv" style="--d:490"><b>3</b>$47.99 a year</li>
+        <li class="rv" style="--d:560"><b>4</b>Your home screen</li>
+        <li class="rv then" style="--d:630"><b>→</b>First video: after</li>
+      </ol>
+      <div class="p mt2 rv" style="--d:720;max-width:56cqw;font-size:3.9cqw" data-k="c4p"></div>
+      <div class="src auto rv" style="--d:800;max-width:54cqw" data-k="c4s"></div>
+    </section>
+
+    <!-- 5 · prices and the trial -->
+    <section class="card bg-pro" data-ms="8500">
+      <div class="lbl rv" style="color:var(--sky2)" data-k="c5l"></div>
+      <ul class="plans rv" style="--d:100">
+        <li><span>VEED PRO yearly</span><b>$47.99 / year</b></li>
+        <li><span>VEED PRO monthly</span><b>$6.99 / month</b></li>
+        <li><span>Free trial</span><b>7 days</b></li>
+        <li><span>Ultra (See all plans)</span><b>$300.00 / year</b></li>
+      </ul>
+      <div class="giant mt3 pop" style="font-size:21cqw;--d:250;letter-spacing:-.05em"><span class="gtxt">$4.00</span></div>
+      <div class="h rv" style="--d:350;font-size:7.4cqw;max-width:52cqw" data-k="c5h"></div>
+      <div class="p mt2 rv" style="--d:450;max-width:50cqw;font-size:3.9cqw" data-k="c5p"></div>
+      <div class="mt2 rv" style="--d:550"><span class="chip" style="background:var(--sky);color:var(--ink)" data-k="i4c"></span></div>
+      <div class="src auto rv" style="--d:650;max-width:50cqw" data-k="c5s"></div>
+      <img class="phone sm float rv" style="--d:300" src="assets/hero/today.png" alt="">
+    </section>
+
+    <!-- 6 · five ideas -->
+    <section class="card bg-cream" data-ms="9500" data-light>
+      <div class="lbl rv" style="color:var(--blue)" data-k="c6l"></div>
+      <div class="h mt1 rv" style="--d:100" data-k="c6h"></div>
+      <ol class="ideas">
+        <li class="rv" style="--d:250"><span class="n">01</span><b data-k="i1"></b><i data-k="i1r"></i></li>
+        <li class="rv" style="--d:350"><span class="n">02</span><b data-k="i2"></b><i data-k="i2r"></i></li>
+        <li class="rv" style="--d:450"><span class="n">03</span><b data-k="i3"></b><i data-k="i3r"></i></li>
+        <li class="rv" style="--d:550"><span class="n">04</span><b data-k="i4"></b><i class="rv4" data-k="i4r"></i></li>
+        <li class="rv" style="--d:650"><span class="n">05</span><b data-k="i5"></b><i data-k="i5r"></i></li>
+      </ol>
+      <div class="src auto rv" style="--d:800" data-k="c6s"></div>
+    </section>
+
+    <!-- 7 · biggest gift: a finished video before any price -->
+    <section class="card bg-night" data-ms="7500">
+      <div class="lbl rv" style="color:var(--sky)" data-k="c7l"></div>
+      <div class="h mt1 rv" style="--d:100;font-size:9.4cqw" data-k="c7h"></div>
+      <div class="giant mt2 pop" style="font-size:17.5cqw;--d:250;letter-spacing:-.05em"><span class="gtxt" data-k="r1020"></span></div>
+      <div class="p rv" style="--d:300;font-weight:800" data-k="cr"></div>
+      <div class="p mt2 rv" style="--d:450;max-width:52cqw" data-k="c7p"></div>
+      <img class="phone float rv" style="--d:300" src="assets/hero/win-b.png" alt="">
+    </section>
+
+    <!-- 8 · one more idea: open on the promise of the ad -->
+    <section class="card bg-pro" data-ms="7500">
+      <div class="lbl rv" style="color:var(--sky2)" data-k="c8l"></div>
+      <div class="h mt1 rv" style="--d:100;font-size:9.4cqw" data-k="c8h"></div>
+      <div class="giant mt2 pop" style="font-size:17.5cqw;color:var(--sky);--d:250;letter-spacing:-.05em" data-k="r38"></div>
+      <div class="p rv" style="--d:300;font-weight:800" data-k="cr"></div>
+      <div class="p mt2 rv" style="--d:450;max-width:52cqw" data-k="c8p"></div>
+      <img class="phone float rv" style="--d:300" src="assets/hero/arrive-a.png" alt="">
+    </section>
+
+    <!-- 9 · from the reviews: let them finish -->
+    <section class="card bg-sky" data-ms="9500" data-light>
+      <svg class="deco" viewBox="-50 -50 100 100" style="width:160cqw;height:160cqw;left:-30cqw;top:52cqw;opacity:.28"><g class="spinme burst" fill="#fff"></g></svg>
+      <div class="lbl rv" style="color:var(--navy)" data-k="c9l"></div>
+      <div class="giant mt2 pop" style="font-size:25cqw;color:var(--pro);--d:150;letter-spacing:-.06em">Export</div>
+      <div class="h mt1 rv" style="--d:250;font-size:8.6cqw" data-k="c9h"></div>
+      <div class="p mt2 rv" style="--d:400;font-size:4.2cqw" data-k="c9p"></div>
+      <div class="mt2 rv" style="--d:500"><span class="chip" style="background:var(--ink);color:var(--sky)" data-k="i5c"></span></div>
+      <div class="src auto rv" style="--d:600;opacity:.85" data-k="c9s"></div>
+    </section>
+
+    <!-- 10 · outcome -->
+    <section class="card bg-night" data-ms="8000">
+      <svg class="deco" viewBox="-50 -50 100 100" style="width:160cqw;height:160cqw;left:-30cqw;top:36cqw;opacity:.1"><g class="spinme burst" fill="#B3FE5C"></g></svg>
+      <div class="lbl rv" style="color:var(--sky)" data-k="c10l"></div>
+      <div class="h mt1 rv" style="--d:100" data-k="c10h"></div>
+      <div class="giant mt3 pop" style="font-size:19cqw;--d:250;letter-spacing:-.05em"><span class="gtxt" data-k="r1020"></span></div>
+      <div class="p rv" style="--d:300;font-weight:800" data-k="cr"></div>
+      <div class="giant mt2 pop" style="font-size:12cqw;--d:350;letter-spacing:-.05em;color:var(--lilac)" data-k="r510"></div>
+      <div class="p rv" style="--d:400;font-weight:800" data-k="trials"></div>
+      <div class="p mt3 rv" style="--d:450;max-width:72cqw" data-k="c10p"></div>
+      <div class="src auto rv" style="--d:600;opacity:.8" data-k="c10s"></div>
+    </section>
+
+    <!-- 11 · end -->
+    <section class="card bg-pro" data-ms="12000" data-end>
+      <div class="lbl rv" style="color:var(--sky2)" data-k="c11l"></div>
+      <div class="h mt1 rv" style="--d:100;font-size:10.6cqw">Happy holidays, <em style="color:var(--sky)">VEED.</em></div>
+      <div class="p mt2 rv" style="--d:250" data-k="c11p"></div>
+      <div class="btns rv" style="--d:400;margin-top:5cqw">
+        <a class="btn" href="./?view=proto"><span data-k="b1"></span><span>→</span></a>
+        <a class="btn ghost" href="./"><span data-k="b2"></span><span>→</span></a>
+        <a class="btn ghost" href="https://adapty.io/schedule-demo/" target="_blank" rel="noopener"><span data-k="b3"></span><span>↗</span></a>
+      </div>
+      <button class="replay rv" style="--d:500" id="replay" data-k="replay"></button>
+      <svg class="string rv" id="endString" style="--d:550" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <div class="src mt1 rv" style="--d:600" data-k="c11s"></div>
+    </section>
+    <canvas id="sspark" aria-hidden="true"></canvas>
+  </div>
+  <button class="side next" id="sNext" aria-label="Next card">›</button>
+</div>
+
+<!-- ───────── GIF stage (only with ?gif) ───────── -->
+<div id="gifStage" aria-hidden="true">
+  <div class="gs-glow"></div>
+  <div id="gsSpark"></div>
+  <div class="gs-garland" id="gsGarland"></div>
+  <img class="gs-logo" src="assets/brand/veed-logo-light.svg" alt="">
+  <div class="gs-copy">
+    <div class="k">To VEED · from Adapty</div>
+    <h2 data-k="h1"></h2>
+    <p data-k="gifP"></p>
+    <div class="gs-pill" data-k="gifPill"></div>
+  </div>
+  <div class="gs-gw" id="gsGw">
+    <div class="gs-rays"><svg viewBox="-100 -100 200 200" width="420" height="420" id="gsRaysSvg"></svg></div>
+    <div class="gs-card gs-c1"><b data-k="mini1n"></b><span data-k="mini1"></span></div>
+    <div class="gs-card gs-c2"><b data-k="mini2n"></b><span data-k="mini2"></span></div>
+    <div class="gs-card gs-c3"><b data-k="mini3n"></b><span data-k="mini3"></span></div>
+    <div id="gsGiftSlot"></div>
+  </div>
+  <div class="gs-shore" id="gsShore"></div>
+  <div class="gs-from" data-k="brand"></div>
+</div>
+
+<script>
+(() => {
+const Q = new URLSearchParams(location.search);
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const COLORS = ['#B3FE5C','#8E61F4','#FFD27A','#FFFFFF','#D9FFAD','#4E53F0','#C9B3FF'];
+const LIGHTS = ['#FFD27A','#B3FE5C','#FFFFFF','#C9B3FF','#D9FFAD'];
+
+/* ───── words ───── */
+const T = {
+  brand:'Adapty · Holiday growth audit', skip:'Skip to the audit',
+  h1:'Your 2026, <em>wrapped.</em>',
+  introP:'A year of creator reviews, your first launch and five ideas for 2027 inside. Open the box: it takes a minute.',
+  openBtn:'Open your gift', openSmall:'Tap the box · 11 cards · about a minute',
+  mini1n:'4.8★', mini1:'on the App Store', mini2n:'5', mini2:'ideas for 2027', mini3n:'+10–20%', mini3:'conversion to purchase',
+  gifP:'What creators say, what your first launch shows and five ideas for 2027.', gifPill:'Open your gift →',
+  c1h:'We spent 2026 with your app.', c1t:'Here’s what creators told you, and five ideas for 2027.',
+  c2l:'What creators love', c2p:'<b>20,153 ratings</b> on the US App Store.',
+  c2e:'57 five-star reviews this year. One creator’s channel went from about 100 subscribers to over 400.',
+  c3l:'Last 12 months · your best reviews', c3h:'What the year <em>said.</em>',
+  c3a:'say it’s easy, quick or saves them time',
+  c3b:'praise your captions and translation, in Arabic, Farsi, Spanish and Nepali',
+  c3c:'say VEED is part of how they post: YouTube, TikTok, Instagram',
+  c3s:'Read by us: the 64 four- and five-star reviews on your US App Store, 1 Dec 2025 – 1 Dec 2026. A review can count in more than one row.',
+  c4l:'The first launch today', c4h:'videos made <em>before the paywall.</em>',
+  c4p:'Your creator ads promise reels without a filming day. Today VEED PRO comes first, at $47.99 a year. In 2027 the first reel can come first.',
+  c4s:'From a recording of VEED Lite’s first launch (ScreensDesign, March 2026).',
+  c5l:'Your prices', c5h:'a month on the <em>yearly plan.</em>',
+  c5p:'5 creators this year call VEED affordable or “worth every cent”. Show the 7 free days as Today, Day 5, Day 7, and the trial is easy to start.',
+  c5s:'Your paywall and See all plans (recording, March 2026); your US in-app purchases, 9 Dec 2026.',
+  c6l:'Inside the box', c6h:'Five ideas <em>for 2027.</em>',
+  i1:'Open on the promise of the ad', i2:'One question that shapes the first video', i3:'A finished video before any price',
+  i4:'A 7-day trial that’s easy to start', i5:'Let them finish, then ask again',
+  i1r:'+3–8%', i2r:'+5–10%', i3r:'+10–20%', i4r:'+5–10%', i5r:'+3–8%', i4c:'Idea 04 · +5–10% trials started', i5c:'Idea 05 · +3–8%',
+  c6s:'Green: conversion to purchase. Purple: trials started. Ranges are Adapty’s for a change of this size.',
+  c7l:'The biggest gift', c7h:'A finished video <em>before any price.</em>', r1020:'+10–20%', r38:'+3–8%', r510:'+5–10%',
+  trials:'trials started', cr:'conversion to purchase',
+  c7p:'Their AI actor talking, their captions or their edit, with the VEED mark on it. Then VEED PRO, at export.',
+  c8l:'One more idea', c8h:'Open on the promise <em>of the ad.</em>',
+  c8p:'Your three creator ads promise three things: reels without filming, captions people read, a finished edit fast. Each gets its own first screen.',
+  c9l:'One more way to say yes', c9h:'Let them finish, <em>then ask again.</em>',
+  c9p:'Today ✕ on the paywall goes to your home screen. Here it opens one sheet: export this video free with the VEED mark, or in 4K without it for $4.00 a month on Yearly. The video they made stays theirs either way.',
+  c9s:'From the recording of your first launch (March 2026) and your VEED PRO paywall: Yearly $47.99, $4.00 a month.',
+  c10l:'Run together', c10h:'What 2027 <em>could</em> look like.',
+  c10p:'Every new install makes a first video before VEED PRO, whichever creator ad brought them.',
+  c10s:'The ideas overlap, so they don’t add up. Each flow runs as an A/B test against today’s first launch.',
+  c11l:'That’s a wrap', c11p:'Happy editing in 2027. The full audit is one tap away: three first launches in your design and at your prices, one per ad, with all five ideas on the screens where they belong.',
+  b1:'Open the prototype', b2:'Read the full audit', b3:'Book a demo', replay:'Replay from the start',
+  c11s:'From Adapty. Sources: your US App Store (4.8 from 20,153 ratings) and its four- and five-star reviews, 1 Dec 2025 – 1 Dec 2026; a recording of VEED Lite’s first launch, March 2026; your US in-app purchases, 9 Dec 2026; veed.io.'
+};
+function applyText(){
+  $$('[data-k]').forEach(el => { const v = T[el.dataset.k]; if (v != null) el.innerHTML = v; });
+  $$('[data-count]').forEach(el => el.textContent = fmt(+el.dataset.count, +(el.dataset.dec||0)));
+}
+const fmt = (v, dec) => dec ? v.toFixed(dec) : Math.round(v).toLocaleString('en-US');
+
+/* ───── wrapping-paper patterns: stars and play marks ───── */
+const uri = s => `url("data:image/svg+xml,${encodeURIComponent(s)}")`;
+const star4 = (x, y, r) => `M${x} ${y-r}L${x+r*.28} ${y-r*.28}L${x+r} ${y}L${x+r*.28} ${y+r*.28}L${x} ${y+r}L${x-r*.28} ${y+r*.28}L${x-r} ${y}L${x-r*.28} ${y-r*.28}Z`;
+/* a small play mark, centred on (x, y), size s */
+const play = (x, y, s) => { const k0 = s/10; return `M${(x-5*k0).toFixed(1)} ${(y-7*k0).toFixed(1)}L${(x+8*k0).toFixed(1)} ${y.toFixed(1)}L${(x-5*k0).toFixed(1)} ${(y+7*k0).toFixed(1)}Z`; };
+const R = document.documentElement.style;
+R.setProperty('--pat-stars', uri(`<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80'><path d='${star4(20,22,7)}${star4(60,60,4.5)}' fill='#B3FE5C'/><path d='${star4(66,14,2.5)}${star4(14,64,3)}' fill='#FFFFFF'/></svg>`));
+R.setProperty('--pat-play', uri(`<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><g transform='rotate(40 30 30)'><path d='${play(30,30,9)}' fill='#B3FE5C' opacity='.28'/></g><path d='${star4(90,92,6)}' fill='#8E61F4' opacity='.14'/><circle cx='92' cy='28' r='2' fill='#121212' opacity='.12'/></svg>`));
+R.setProperty('--pat-starw', uri(`<svg xmlns='http://www.w3.org/2000/svg' width='90' height='90'><path d='${star4(22,22,6)}' fill='#fff'/><g transform='rotate(40 68 66)'><path d='${play(68,66,7)}' fill='#fff'/></g></svg>`));
+R.setProperty('--pat-paper', uri(`<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60'><path d='${star4(15,15,5.5)}${star4(45,45,3.8)}' fill='#fff' opacity='.55'/><circle cx='46' cy='13' r='2.2' fill='#FFD27A'/><circle cx='13' cy='46' r='1.7' fill='#C9B3FF'/></svg>`));
+
+/* ───── rays, bursts ───── */
+function rays(svg, n){
+  let s=''; for(let i=0;i<n;i++){ const a=i*2*Math.PI/n, w=Math.PI/n*.55;
+    s+=`<path d="M0 0 L${100*Math.cos(a-w)} ${100*Math.sin(a-w)} L${100*Math.cos(a+w)} ${100*Math.sin(a+w)} Z" fill="#D9FFAD" opacity=".3"/>`; }
+  svg.innerHTML = `<defs><radialGradient id="rg${svg.id}"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset=".35" stop-color="#D9FFAD" stop-opacity=".45"/><stop offset="1" stop-color="#B3FE5C" stop-opacity="0"/></radialGradient></defs>`+s+`<circle r="60" fill="url(#rg${svg.id})"/>`;
+}
+rays($('#raysSvg'), 16); rays($('#gsRaysSvg'), 16);
+$$('.burst').forEach(g => { let p=''; const n=22; for(let i=0;i<n*2;i++){ const r=i%2?30:50, a=i*Math.PI/n; p+=`${(r*Math.cos(a)).toFixed(1)},${(r*Math.sin(a)).toFixed(1)} `; } g.innerHTML=`<polygon points="${p}"/>`; });
+/* a short string of lights across the end card */
+(() => { const s = $('#endString'); let h = '<path d="M-2 2 Q 25 11 50 4 T 102 3" stroke="#050606" stroke-width=".6" fill="none" opacity=".7"/>';
+  const pts = [[6,4.6],[16,7.4],[27,8.4],[38,7],[50,4],[61,4.6],[72,6.2],[83,5.6],[94,3.6]];
+  pts.forEach(([x,y],i) => { const c = LIGHTS[i%5]; h += `<ellipse cx="${x}" cy="${y+1.6}" rx="1.1" ry="1.7" fill="${c}"/><ellipse cx="${x}" cy="${y+1.6}" rx="2.4" ry="3" fill="${c}" opacity=".25"/>`; });
+  s.innerHTML = h; })();
+
+/* ───── string lights in swags, built at real pixel width ───── */
+function lights(el, W, opt){
+  const sw = opt.swags, seg = W / sw, top = opt.top, sag = opt.sag;
+  const pt = (i, t) => { const x0 = seg*i, x1 = seg*(i+1), cx = x0 + seg/2;
+    return [ (1-t)*(1-t)*x0 + 2*(1-t)*t*cx + t*t*x1, (1-t)*(1-t)*top + 2*(1-t)*t*(top+sag*2) + t*t*top ]; };
+  let d = ''; for (let i = 0; i < sw; i++) { const x0 = seg*i; d += `M${x0} ${top}Q${x0+seg/2} ${top+sag*2} ${x0+seg} ${top}`; }
+  el.innerHTML = `<svg width="${W}" height="${opt.h}" viewBox="0 0 ${W} ${opt.h}"><path d="${d}" stroke="#050606" stroke-width="${opt.sw}" fill="none"/></svg>`;
+  let k = 0;
+  for (let i = 0; i < sw; i++) for (let j = 1; j <= opt.per; j++) {
+    const t = j / (opt.per + 1), [x, y] = pt(i, t), b = document.createElement('i'); b.className = opt.cls;
+    b.style.cssText = `left:${x.toFixed(1)}px;top:${(y + 2).toFixed(1)}px;--c:${LIGHTS[k%5]};--dl:${(-(k*.4)%1.6).toFixed(2)}s;--t:${(1.2+(k%3)*.4).toFixed(1)}s;--on:${(.4 + k*.07).toFixed(2)}s`;
+    el.appendChild(b); k++; }
+}
+/* ───── the timeline strip: ground, sprocket holes, a row of lime markers and a row of lights that chase ───── */
+function strip(el, H, o){
+  el.innerHTML = `<svg viewBox="0 0 1000 ${H}" preserveAspectRatio="none">
+    <path d="M0 ${o.g} C 250 ${o.g-6}, 750 ${o.g-6}, 1000 ${o.g} L1000 ${H} L0 ${H} Z" fill="#020814"/>
+    <path d="M0 ${o.g} C 250 ${o.g-6}, 750 ${o.g-6}, 1000 ${o.g}" stroke="#B3FE5C" stroke-width="1.2" fill="none" opacity=".45"/>
+    <path d="M0 ${o.cl} L1000 ${o.cl}" stroke="#fff" stroke-width="${o.clw}" stroke-dasharray="10 16" fill="none" opacity=".3"/></svg>`;
+  let h = '';
+  for (let i = 0; i < o.nA; i++) h += `<i class="${o.cls}" style="left:${((i+.5)/o.nA*100).toFixed(2)}%;top:${o.a}px;--c:#B3FE5C"></i>`;
+  for (let i = 0; i < o.nB; i++) h += `<i class="${o.cls} ch" style="left:${((i+.5)/o.nB*100).toFixed(2)}%;top:${o.b}px;--c:${i%2 ? '#FFD27A' : '#FFFFFF'};--dl:${(i/o.nB*1.6).toFixed(2)}s"></i>`;
+  el.insertAdjacentHTML('beforeend', h);
+}
+
+/* ───── GIF mode ───── */
+if (Q.has('gif')) {
+  document.body.classList.add('gifmode'); const SQ = Q.has('sq'); if (SQ) document.body.classList.add('sq');
+  applyText();
+  $('#gsGiftSlot').appendChild($('#gift').cloneNode(true));
+  const g = $('#gsGiftSlot .gift'); ['id','tabindex','role'].forEach(a => g.removeAttribute(a));
+  g.querySelector('#bg1').id = 'bg2'; g.querySelectorAll('[fill="url(#bg1)"]').forEach(p => p.setAttribute('fill', 'url(#bg2)'));
+  lights($('#gsGarland'), 600, {swags:3, per:6, top:4, sag:14, sw:1.6, h:60, cls:'gs-bulb'});
+  strip($('#gsShore'), 56, {g:14, cl:50, clw:1.4, a:21, b:30, nA:12, nB:9, cls:'gs-rl'});
+  let seed = 29; const rnd = () => { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; };
+  const H = SQ ? 600 : 400; let s = ''; const SC = ['#FFFFFF','#D9FFAD','#FFD27A','#C9B3FF'];
+  for (let i = 0; i < (SQ ? 14 : 10); i++) { const du = [3.2, 6.4, 6.4][i % 3];
+    s += `<i class="gs-spark" style="left:${(rnd()*600).toFixed(0)}px;--s:${(2+rnd()*2.4).toFixed(1)}px;--o:${(.45+rnd()*.5).toFixed(2)};--c:${SC[i%4]};--du:${du}s;--dx:${(rnd()*40-20).toFixed(0)}px;--rise:${(H*.55+rnd()*H*.4).toFixed(0)}px;animation-delay:${(-rnd()*du).toFixed(2)}s"></i>`; }
+  $('#gsSpark').innerHTML = s;
+  let c = ''; for (let i = 0; i < 36; i++) { const a = -Math.PI*(.12+rnd()*.76), v = 90+rnd()*120;
+    c += `<i class="gs-conf" style="--x:${(Math.cos(a)*v).toFixed(0)}px;--y:${(Math.sin(a)*v).toFixed(0)}px;--r:${(rnd()*900-450).toFixed(0)}deg;--w:${(4+rnd()*4).toFixed(1)}px;--h:${(6+rnd()*6).toFixed(1)}px;--c:${COLORS[i%COLORS.length]}"></i>`; }
+  $('#gsGw').insertAdjacentHTML('beforeend', c);
+  window.GIF_MS = 6400; window.GIF_H = H;
+  window.gifAt = ms => document.getAnimations().forEach(a => { a.pause(); a.currentTime = ms; });
+  if (Q.has('t')) requestAnimationFrame(() => gifAt(+Q.get('t')));
+  return;
+}
+
+applyText();
+
+/* ───── background: soft lights + slow sparkles (no snow) ───── */
+(() => { let h=''; const cols=['#B3FE5C','#8E61F4','#FFD27A','#4E53F0','#C9B3FF'];
+  for (let i=0;i<11;i++) h += `<i style="--c:${cols[i%5]};width:${60+(i*37)%90}px;height:${60+(i*37)%90}px;left:${(i*89)%100}%;top:${(i*53)%85}%;--t:${9+(i%4)*3}s;--dx:${(i%2?1:-1)*40}px;--dy:${(i%3-1)*30}px"></i>`;
+  $('#bokeh').innerHTML = h; })();
+function sparkField(canvas, count, opts = {}){
+  const x = canvas.getContext('2d'); let W, H, F = []; const cols = ['#FFFFFF','#D9FFAD','#FFD27A','#C9B3FF'];
+  function size(){ const d = devicePixelRatio || 1, r = canvas.getBoundingClientRect(); W = canvas.width = Math.max(1, r.width*d); H = canvas.height = Math.max(1, r.height*d);
+    const n = RM ? Math.round(count()/4) : count();
+    F = Array.from({length:n}, (_, i) => { const z = Math.random(); return {x:Math.random()*W, y:Math.random()*H, r:(.6 + z*1.6)*d*(opts.scale||1), v:(.04 + z*.22)*d, p:Math.random()*6.28, o:(.3 + z*.6)*(opts.alpha||1), c:cols[i%4]}; }); }
+  size(); addEventListener('resize', size);
+  return { size, tick(){ x.clearRect(0,0,W,H);
+    for (const f of F) { if (!RM) { f.y -= f.v; f.p += .03; if (f.y < -5) { f.y = H+5; f.x = Math.random()*W; } }
+      x.globalAlpha = f.o*(.55 + .45*Math.sin(f.p)); x.shadowBlur = f.r*4; x.shadowColor = f.c; x.beginPath(); x.arc(f.x, f.y, f.r, 0, 6.283); x.fillStyle = f.c; x.fill(); } } };
+}
+const S1 = sparkField($('#spark'), () => Math.round(Math.min(140, innerWidth/10)));
+const S2 = sparkField($('#sspark'), () => 26, {alpha:.5, scale:.8});
+let storyOpen = false;
+(function frame(){ if (!storyOpen) S1.tick(); else S2.tick(); requestAnimationFrame(frame); })();
+const LO = () => ({swags: innerWidth < 700 ? 2 : 4, per: 7, top:6, sag:26, sw:2, h:100, cls:'bulb'});
+lights($('#garland'), innerWidth, LO());
+strip($('#shore'), 104, {g:40, cl:86, clw:2, a:52, b:66, nA: innerWidth < 700 ? 16 : 34, nB: innerWidth < 700 ? 12 : 24, cls:'rl'});
+let gw = innerWidth; addEventListener('resize', () => { if (Math.abs(innerWidth - gw) > 40) { gw = innerWidth; lights($('#garland'), innerWidth, LO()); } });
+
+/* ───── confetti ───── */
+const cc = $('#confetti'), cx = cc.getContext('2d'); let bits = [], cRun = false;
+function burst(){
+  if (RM) return; const d = devicePixelRatio || 1; cc.width = innerWidth*d; cc.height = innerHeight*d;
+  const r = $('#gift').getBoundingClientRect(), ox = (r.left + r.width/2)*d, oy = (r.top + r.height*.3)*d;
+  for (let i = 0; i < 200; i++) { const a = -Math.PI*(.1+Math.random()*.8), v = (6+Math.random()*13)*d;
+    bits.push({x:ox, y:oy, vx:Math.cos(a)*v, vy:Math.sin(a)*v, w:(5+Math.random()*6)*d, h:(8+Math.random()*8)*d, r:Math.random()*6, vr:(Math.random()-.5)*.4, c:COLORS[i%COLORS.length], l:1, star: i%7===0}); }
+  if (!cRun) { cRun = true; requestAnimationFrame(cTick); }
+}
+function cTick(){ cx.clearRect(0,0,cc.width,cc.height); const d = devicePixelRatio || 1;
+  bits = bits.filter(b => b.l > 0 && b.y < cc.height+40);
+  for (const b of bits) { b.vy += .32*d; b.vx *= .985; b.vy *= .985; b.x += b.vx; b.y += b.vy; b.r += b.vr; b.l -= .0055;
+    cx.save(); cx.globalAlpha = Math.max(0, Math.min(1, b.l*2)); cx.translate(b.x, b.y); cx.rotate(b.r); cx.fillStyle = b.c;
+    if (b.star) { cx.beginPath(); const s = b.w*.9; for (let k=0;k<8;k++){ const rr = k%2 ? s*.35 : s, a = k*Math.PI/4; cx.lineTo(Math.cos(a)*rr, Math.sin(a)*rr); } cx.fill(); }
+    else { cx.scale(1, Math.cos(b.r*2)); cx.fillRect(-b.w/2, -b.h/2, b.w, b.h); }
+    cx.restore(); }
+  if (bits.length) requestAnimationFrame(cTick); else { cRun = false; cx.clearRect(0,0,cc.width,cc.height); } }
+
+/* ───── story ───── */
+const cards = $$('.card'), story = $('#story'), wrap = $('#wrap');
+$('#bars').innerHTML = cards.map(() => '<div class="pb"><i></i></div>').join('');
+const fills = $$('#bars i');
+let cur = -1, t0 = 0, elapsed = 0, paused = false, raf = 0;
+function setSW(){ document.documentElement.style.setProperty('--sw', story.offsetWidth + 'px'); }
+function countUp(card){
+  card.querySelectorAll('[data-count]').forEach(el => {
+    const to = +el.dataset.count, from = +(el.dataset.from||0), dec = +(el.dataset.dec||0), t1 = performance.now(), D = RM ? 0 : 1100;
+    const step = now => { const k = D ? Math.min(1, (now-t1)/D) : 1, e = 1 - Math.pow(1-k, 3);
+      el.textContent = fmt(from + (to-from)*e, dec); if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step); });
+}
+function show(i){
+  i = Math.max(0, Math.min(cards.length-1, i));
+  cards.forEach((c, k) => c.classList.toggle('on', k === i));
+  story.classList.toggle('light', cards[i].hasAttribute('data-light'));
+  fills.forEach((f, k) => f.style.width = k < i ? '100%' : '0%');
+  cur = i; elapsed = 0; t0 = performance.now(); countUp(cards[i]);
+  history.replaceState(null, '', location.pathname + '?card=' + (i+1));
+}
+function loop(now){
+  if (!storyOpen) return;
+  if (!paused) { const ms = +cards[cur].dataset.ms, e = elapsed + (now - t0);
+    fills[cur].style.width = Math.min(100, e/ms*100) + '%';
+    if (e >= ms) { if (cur < cards.length-1) show(cur+1); else { fills[cur].style.width = '100%'; paused = true; setPauseIcon(); } } }
+  raf = requestAnimationFrame(loop);
+}
+function setPause(p){ if (p === paused) return; if (p) elapsed += performance.now() - t0; else t0 = performance.now(); paused = p; setPauseIcon(); }
+function setPauseIcon(){ const b = $('#pauseBtn'); b.textContent = paused ? '▶' : '❚❚'; b.setAttribute('aria-label', paused ? 'Play' : 'Pause'); }
+function openStory(i = 0){
+  storyOpen = true; wrap.classList.add('on'); wrap.setAttribute('aria-hidden', 'false'); paused = false; setPauseIcon(); setSW(); S2.size();
+  show(i); cancelAnimationFrame(raf); raf = requestAnimationFrame(loop);
+}
+function closeStory(){
+  storyOpen = false; wrap.classList.remove('on'); wrap.setAttribute('aria-hidden', 'true');
+  cards.forEach(c => c.classList.remove('on'));
+  $('#scene').classList.remove('opened'); history.replaceState(null, '', location.pathname);
+}
+let opening = false;
+function openGift(){
+  if (opening) return; opening = true;
+  $('#scene').classList.add('opened'); setTimeout(burst, 180);
+  setTimeout(() => { openStory(0); opening = false; }, RM ? 200 : 1800);
+}
+$('#gift').addEventListener('click', openGift);
+$('#gift').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openGift(); } });
+$('#openBtn').addEventListener('click', openGift);
+$('#closeBtn').addEventListener('click', e => { e.stopPropagation(); closeStory(); });
+$('#pauseBtn').addEventListener('click', e => { e.stopPropagation(); setPause(!paused); });
+$('#replay').addEventListener('click', e => { e.stopPropagation(); paused = false; setPauseIcon(); show(0); });
+$('#sPrev').addEventListener('click', () => show(cur-1));
+$('#sNext').addEventListener('click', () => { if (cur < cards.length-1) show(cur+1); });
+wrap.addEventListener('click', e => { if (e.target === wrap) closeStory(); });
+
+let holdT = 0, held = false, downX = 0;
+const taps = $('#taps');
+taps.addEventListener('pointerdown', e => { downX = e.clientX; held = false; holdT = setTimeout(() => { held = true; setPause(true); }, 240); });
+taps.addEventListener('pointerup', () => { clearTimeout(holdT);
+  if (held) { setPause(false); return; }
+  const r = story.getBoundingClientRect();
+  if (downX - r.left < r.width*.3) show(cur-1); else if (cur < cards.length-1) show(cur+1); });
+taps.addEventListener('pointerleave', () => { clearTimeout(holdT); if (held) { held = false; setPause(false); } });
+addEventListener('keydown', e => { if (!storyOpen) return;
+  if (e.key === 'ArrowRight') { if (cur < cards.length-1) show(cur+1); } else if (e.key === 'ArrowLeft') show(cur-1);
+  else if (e.key === ' ') { e.preventDefault(); setPause(!paused); } else if (e.key === 'Escape') closeStory(); });
+addEventListener('resize', () => { if (storyOpen) { setSW(); S2.size(); } });
+document.addEventListener('visibilitychange', () => { if (storyOpen && document.hidden) setPause(true); });
+
+/* deep links: ?card=n opens on that card, ?open skips the box */
+if (Q.has('card')) { $('#scene').classList.add('opened'); openStory((+Q.get('card')||1) - 1); }
+else if (Q.has('open')) openGift();
+})();
+</script>
+</body>
+</html>
