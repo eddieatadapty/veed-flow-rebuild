@@ -1,0 +1,85 @@
+{
+ "app": "VEED Lite: Quick Video Edits",
+ "app_store_id": "1634439688",
+ "live_url": "https://eddieatadapty.github.io/veed-flow-rebuild/",
+ "flows": [
+  {
+   "channel": "Meta",
+   "ad": "make reels without filming yourself",
+   "headline": "Make reels without filming yourself.",
+   "paywall_opens_on": "their AI actor video, Ready to export",
+   "note": "one question: what the first video is about"
+  },
+  {
+   "channel": "Meta",
+   "ad": "No offense, but captions like these? Immediately scrolling.",
+   "headline": "The best AI captions.",
+   "paywall_opens_on": "the 7-day trial as Today, Day 5, Day 7",
+   "note": "one question: the language they speak"
+  },
+  {
+   "channel": "Meta",
+   "ad": "RIP to teams still spending days on 1 marketing video",
+   "headline": "Automatic edits to go from this… to this.",
+   "paywall_opens_on": "4.8 from 20,153 ratings and two reviewers",
+   "note": "one question: what they start from"
+  }
+ ],
+ "ads_note": "all three Meta ads link to veed.io and none was running on 9 December 2026; no Apple Ads seen",
+ "today": {
+  "text": "every install opens on the same VEED PRO paywall before any clip: Yearly – $47.99 or Monthly – $6.99, a 7-day free trial",
+  "source": "audit_frames"
+ },
+ "prices": {
+  "yearly": "$47.99",
+  "monthly": "$6.99",
+  "trial": "7 days",
+  "source": "their VEED PRO paywall and Apple's purchase sheet (ScreensDesign recording, March 2026); yearly and monthly also in the US App Store In-App Purchases list, 9 December 2026"
+ },
+ "asks": [],
+ "paywall": {
+  "headline": "Unlock everything you need to create pro-quality videos",
+  "uses_answers": false
+ },
+ "rebuild": "each ad opens its own first launch: one question, a first video made before any price, then VEED PRO at export",
+ "ideas": [
+  {
+   "n": 1,
+   "title": "Open on the promise of the ad",
+   "screen": "Arrive",
+   "outcome": "CR +3–8%"
+  },
+  {
+   "n": 2,
+   "title": "One question that shapes the first video",
+   "screen": "One question",
+   "outcome": "CR +5–10%"
+  },
+  {
+   "n": 3,
+   "title": "A finished video before any price",
+   "screen": "First video",
+   "outcome": "CR +10–20%"
+  },
+  {
+   "n": 4,
+   "title": "A 7-day trial that’s easy to start",
+   "screen": "Paywall",
+   "outcome": "trials started +5–10%"
+  },
+  {
+   "n": 5,
+   "title": "Let them finish, then ask again",
+   "screen": "If they close",
+   "outcome": "CR +3–8%"
+  }
+ ],
+ "outcome": {
+  "cr": "+10–20%",
+  "trials": "+5–10%",
+  "note": "they overlap, so they don’t add up"
+ },
+ "languages": [
+  "en"
+ ]
+}
